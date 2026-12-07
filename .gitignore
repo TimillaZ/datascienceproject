@@ -16,3 +16,6 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Intermediate file from report/build_pdf.py
+report/report.html

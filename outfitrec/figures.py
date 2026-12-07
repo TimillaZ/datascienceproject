@@ -179,11 +179,11 @@ def completion():
         ax.bar(x, s.hr3, 0.24, color=color, label=label, edgecolor="white",
                yerr=err, error_kw={"elinewidth": 1, "capsize": 2, "ecolor": INK})
     ax.axhline(0.03, color=MUTED, lw=1, ls=":")
-    ax.text(-0.45, 0.035, "chance (3/100)", fontsize=7, color=MUTED, ha="left")
     ax.set_xticks(range(2), ["distractors: random items", "distractors: other users' pairs"])
     ax.set_ylabel("hit rate @ 3")
     ax.legend(fontsize=7)
-    ax.set_title("Given one item, is the true pair in the top 3 of 100?", fontsize=9, color=MUTED)
+    ax.set_title("Given one item, is the true pair in the top 3 of 100? (dotted = chance, 3%)", fontsize=9,
+                 color=MUTED)
     save(fig, "completion.png")
 
 

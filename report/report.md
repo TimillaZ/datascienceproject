@@ -207,13 +207,14 @@ can simply memorize them.
 
 Two changes helped, and they stack:
 
+*Best validation loss (lower is better), seed 0.*
+
 | [512, 256] network | fixed negatives | fresh negatives every epoch |
 |---|---|---|
 | dropout 0 | 0.2714 (best epoch 3) | 0.2683 (epoch 3) |
 | dropout 0.2 | 0.2692 (epoch 4) | 0.2666 (epoch 8) |
 | dropout 0.5 | 0.2642 (epoch 11) | **0.2629 (epoch 24)** |
 
-*Best validation loss (lower is better), seed 0.*
 
 Across all 18 configurations the trend is similar but not perfectly uniform. Some dropout
 (0.2 or 0.5) beat no dropout for every width and negative type (6 of 6), and fresh
@@ -370,13 +371,14 @@ The error bars above come from resampling users. They do not include randomness 
 training. We therefore retrained Model 1 with five seeds (same configuration) and re-tuned
 α for each. Seed-to-seed spread is tiny compared with the effect:
 
+*Mean ± standard deviation over 5 training seeds; α = 0.45 was selected for every seed.*
+
 | protocol | Model 1 AUC | Model 2 AUC | Δ AUC |
 |---|---|---|---|
 | vs. random mixes | 0.7805 ± 0.0014 | 0.7810 ± 0.0011 | +0.0005 ± 0.0022 |
 | vs. other users | 0.5002 ± 0.0003 | 0.6008 ± 0.0016 | +0.1006 ± 0.0016 |
 | mixed | 0.6403 ± 0.0006 | 0.6909 ± 0.0010 | +0.0506 ± 0.0010 |
 
-*Mean ± standard deviation over 5 training seeds; α = 0.45 was selected for every seed.*
 
 The third source of randomness, *which* five outfits form a profile, is just as small:
 about 0.001 AUC standard deviation over five random draws (Section 5.4).
