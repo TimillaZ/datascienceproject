@@ -1,0 +1,84 @@
+Model 1 config: hidden=[512, 256] dropout=0.5 resample=True seeds=[0, 1, 2, 3, 4]
+setup 2.7s; candidates: valid=263,865, test=484,134
+[tune] rep=content best alpha=0.45 valid mix AUC=0.6844
+[tune] rep=mlp     best alpha=0.25 valid mix AUC=0.6419
+Model 2: rep=content alpha=0.45 (28s)
+
+Test results (mean over users, 95% bootstrap CI):
+  Baseline (cosine, raw)                 random AUC 0.5338 [0.5266, 0.5411]  NDCG@10 0.1407 [0.1297, 0.1520]
+  Baseline (cosine, raw)                 other  AUC 0.4996 [0.4926, 0.5067]  NDCG@10 0.0870 [0.0784, 0.0957]
+  Baseline (cosine, raw)                 mix    AUC 0.5167 [0.5096, 0.5239]  NDCG@10 0.0596 [0.0525, 0.0671]
+  Baseline (cosine, centered)            random AUC 0.5840 [0.5790, 0.5891]  NDCG@10 0.1940 [0.1825, 0.2064]
+  Baseline (cosine, centered)            other  AUC 0.4998 [0.4946, 0.5050]  NDCG@10 0.0898 [0.0817, 0.0981]
+  Baseline (cosine, centered)            mix    AUC 0.5419 [0.5369, 0.5469]  NDCG@10 0.0684 [0.0615, 0.0757]
+  Model 1 (MLP)                          random AUC 0.7807 [0.7754, 0.7858]  NDCG@10 0.4770 [0.4567, 0.4962]
+  Model 1 (MLP)                          other  AUC 0.5005 [0.4929, 0.5078]  NDCG@10 0.0824 [0.0733, 0.0920]
+  Model 1 (MLP)                          mix    AUC 0.6406 [0.6343, 0.6466]  NDCG@10 0.0801 [0.0711, 0.0897]
+  Style only (alpha=1)                   random AUC 0.6489 [0.6423, 0.6560]  NDCG@10 0.3166 [0.3030, 0.3306]
+  Style only (alpha=1)                   other  AUC 0.6371 [0.6307, 0.6439]  NDCG@10 0.2640 [0.2525, 0.2759]
+  Style only (alpha=1)                   mix    AUC 0.6430 [0.6366, 0.6499]  NDCG@10 0.1941 [0.1835, 0.2050]
+  Model 2 (MLP + style)                  random AUC 0.7821 [0.7768, 0.7874]  NDCG@10 0.5233 [0.5070, 0.5394]
+  Model 2 (MLP + style)                  other  AUC 0.6021 [0.5946, 0.6097]  NDCG@10 0.1727 [0.1606, 0.1852]
+  Model 2 (MLP + style)                  mix    AUC 0.6921 [0.6858, 0.6985]  NDCG@10 0.1635 [0.1517, 0.1757]
+  Model 2, shuffled profiles (control)   random AUC 0.7055 [0.7007, 0.7102]  NDCG@10 0.3268 [0.3132, 0.3404]
+  Model 2, shuffled profiles (control)   other  AUC 0.4979 [0.4921, 0.5037]  NDCG@10 0.0819 [0.0750, 0.0892]
+  Model 2, shuffled profiles (control)   mix    AUC 0.6017 [0.5964, 0.6069]  NDCG@10 0.0763 [0.0696, 0.0833]
+
+Model 2 - Model 1 (per-user paired, 95% bootstrap CI, Wilcoxon p):
+  random/auc   +0.0014 [-0.0023, +0.0050]  p=0.89  users improved 48%
+  random/ndcg10 +0.0463 [+0.0325, +0.0604]  p=2.2e-09  users improved 57%
+  other/auc    +0.1016 [+0.0959, +0.1073]  p=1.4e-99  users improved 94%
+  other/ndcg10 +0.0904 [+0.0811, +0.1002]  p=2.8e-65  users improved 80%
+  mix/auc      +0.0515 [+0.0469, +0.0561]  p=1.6e-69  users improved 83%
+  mix/ndcg10   +0.0834 [+0.0745, +0.0930]  p=1.2e-59  users improved 77%
+
+Spearman(style consistency, delta AUC): {'random': {'rho': 0.41404628463223736, 'p': 1.7263403878017054e-27}, 'other': {'rho': 0.4292691574591344, 'p': 1.2368078143391522e-29}, 'mix': {'rho': 0.4303866970400735, 'p': 8.521052885661114e-30}}
+
+FITB:
+                 method       acc    acc_lo   acc_hi  wilcoxon_p
+Baseline (cosine, raw)  0.289020  0.281760 0.295961         NaN
+         Model 1 (MLP)  0.493583  0.485725 0.501681         NaN
+ Model 2 (MLP + style)  0.490266  0.483383 0.497267         NaN
+           delta M2-M1 -0.003317 -0.008853 0.002151    0.241983
+
+Completion (given one item, rank true pair among 100):
+ variant                 method       hr3    hr3_lo   hr3_hi       mrr    mrr_lo   mrr_hi   wilcoxon_p
+ random Baseline (cosine, raw)  0.046734  0.044030 0.049540  0.067023  0.064870 0.069291          NaN
+ random          Model 1 (MLP)  0.199536  0.191842 0.207111  0.196597  0.190696 0.202433          NaN
+ random  Model 2 (MLP + style)  0.197626  0.190878 0.204594  0.195148  0.189703 0.200751          NaN
+ random      delta M2-M1 (hr3) -0.001910 -0.006803 0.002920       NaN       NaN      NaN 1.546368e-01
+ random      delta M2-M1 (mrr)       NaN       NaN      NaN -0.001450 -0.004981 0.002126 8.429608e-02
+  other Baseline (cosine, raw)  0.039322  0.037015 0.041678  0.060548  0.058592 0.062531          NaN
+  other          Model 1 (MLP)  0.081728  0.077085 0.086450  0.102123  0.098550 0.105719          NaN
+  other  Model 2 (MLP + style)  0.109154  0.104395 0.114096  0.121900  0.118183 0.125793          NaN
+  other      delta M2-M1 (hr3)  0.027426  0.024010 0.030831       NaN       NaN      NaN 4.878853e-52
+  other      delta M2-M1 (mrr)       NaN       NaN      NaN  0.019778  0.017346 0.022219 7.431678e-50
+[k sweep] k=  1 alpha=0.25 random=0.7810 other=0.5364 mix=0.6587
+[k sweep] k=  2 alpha=0.35 random=0.7783 other=0.5628 mix=0.6705
+[k sweep] k=  5 alpha=0.45 random=0.7821 other=0.6021 mix=0.6921
+[k sweep] k= 10 alpha=0.50 random=0.7894 other=0.6286 mix=0.7090
+[k sweep] k= 20 alpha=0.55 random=0.7949 other=0.6520 mix=0.7234
+[k sweep] k= 50 alpha=0.55 random=0.8057 other=0.6667 mix=0.7362
+[k sweep] k=100 alpha=0.55 random=0.8106 other=0.6734 mix=0.7420
+[k sweep] k=200 alpha=0.60 random=0.8067 other=0.6848 mix=0.7458
+[ablation] content mean k= 5 alpha=0.45 valid=0.6844 random=0.7821 other=0.6021 mix=0.6921
+[ablation] content mean k=20 alpha=0.55 valid=0.7134 random=0.7949 other=0.6520 mix=0.7234
+[ablation] content max  k= 5 alpha=0.40 valid=0.6729 random=0.7815 other=0.5798 mix=0.6807
+[ablation] content max  k=20 alpha=0.45 valid=0.6868 random=0.7884 other=0.6008 mix=0.6946
+[ablation] mlp     mean k= 5 alpha=0.25 valid=0.6419 random=0.7800 other=0.5126 mix=0.6463
+[ablation] mlp     mean k=20 alpha=0.40 valid=0.6442 random=0.7787 other=0.5194 mix=0.6491
+[ablation] mlp     max  k= 5 alpha=0.20 valid=0.6410 random=0.7797 other=0.5101 mix=0.6449
+[ablation] mlp     max  k=20 alpha=0.25 valid=0.6430 random=0.7784 other=0.5153 mix=0.6468
+[seed 0] alpha=0.45 random: M1 0.7807 M2 0.7821 other: M1 0.5005 M2 0.6021 mix: M1 0.6406 M2 0.6921
+[seed 1] alpha=0.45 random: M1 0.7808 M2 0.7800 other: M1 0.5001 M2 0.6024 mix: M1 0.6404 M2 0.6912
+[seed 2] alpha=0.45 random: M1 0.7825 M2 0.7800 other: M1 0.4998 M2 0.6010 mix: M1 0.6411 M2 0.6905
+[seed 3] alpha=0.45 random: M1 0.7790 M2 0.7823 other: M1 0.5006 M2 0.6003 mix: M1 0.6398 M2 0.6913
+[seed 4] alpha=0.45 random: M1 0.7793 M2 0.7805 other: M1 0.5003 M2 0.5985 mix: M1 0.6398 M2 0.6895
+
+Wrote results to C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results
+wrote C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\training_curves.png
+wrote C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\main_results.png
+wrote C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\alpha_curves.png
+wrote C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\k_sweep.png
+wrote C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\user_analysis.png
+wrote C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\completion.png

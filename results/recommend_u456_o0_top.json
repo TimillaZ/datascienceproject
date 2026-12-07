@@ -1,0 +1,122 @@
+{
+ "user": 456,
+ "query": {
+  "top": 53348
+ },
+ "truth": [
+  53348,
+  35207,
+  35896
+ ],
+ "profile": [
+  [
+   77369,
+   28510,
+   48688
+  ],
+  [
+   29356,
+   58342,
+   58783
+  ],
+  [
+   54927,
+   35978,
+   5336
+  ],
+  [
+   58065,
+   41547,
+   53659
+  ],
+  [
+   44335,
+   54585,
+   53806
+  ]
+ ],
+ "alpha": 0.45,
+ "representation": "content",
+ "model1": [
+  {
+   "outfit": [
+    53348,
+    14908,
+    65022
+   ],
+   "score": 5.26565408706665,
+   "images": [
+    "e8091e5d4c014979b98ac4b1c91aa5cf2f86fb0e.jpg",
+    "0029d0996c8fa75788aaf0fd7e5905b77dc35e7e.jpg",
+    "e5783d86c5c55a2788dc8d66fa11f4f5c584b400.jpg"
+   ]
+  },
+  {
+   "outfit": [
+    53348,
+    55919,
+    65105
+   ],
+   "score": 5.0331645011901855,
+   "images": [
+    "e8091e5d4c014979b98ac4b1c91aa5cf2f86fb0e.jpg",
+    "4a3b34421a5c26bb569bc151dfd52c5918a8d454.jpg",
+    "60b13ee1a9c634f9ded4639f7bb51d191c250f90.jpg"
+   ]
+  },
+  {
+   "outfit": [
+    53348,
+    23652,
+    61381
+   ],
+   "score": 4.713637828826904,
+   "images": [
+    "e8091e5d4c014979b98ac4b1c91aa5cf2f86fb0e.jpg",
+    "b109ecd61cdbe5263e32acf5dd29a87968cc1a84.jpg",
+    "c956a4e28d1cbe7ce32a980161ecd0c8805d3c4c.jpg"
+   ]
+  }
+ ],
+ "model2": [
+  {
+   "outfit": [
+    53348,
+    14908,
+    65022
+   ],
+   "score": 3.7525978088378906,
+   "images": [
+    "e8091e5d4c014979b98ac4b1c91aa5cf2f86fb0e.jpg",
+    "0029d0996c8fa75788aaf0fd7e5905b77dc35e7e.jpg",
+    "e5783d86c5c55a2788dc8d66fa11f4f5c584b400.jpg"
+   ]
+  },
+  {
+   "outfit": [
+    53348,
+    23652,
+    61381
+   ],
+   "score": 3.088972568511963,
+   "images": [
+    "e8091e5d4c014979b98ac4b1c91aa5cf2f86fb0e.jpg",
+    "b109ecd61cdbe5263e32acf5dd29a87968cc1a84.jpg",
+    "c956a4e28d1cbe7ce32a980161ecd0c8805d3c4c.jpg"
+   ]
+  },
+  {
+   "outfit": [
+    53348,
+    29534,
+    20273
+   ],
+   "score": 2.984457492828369,
+   "images": [
+    "e8091e5d4c014979b98ac4b1c91aa5cf2f86fb0e.jpg",
+    "1b3bd0073f91f6cc04c505188de932a44f27de27.jpg",
+    "ed6e84d2be446e862393c18045c40b4cf9cecf0e.jpg"
+   ]
+  }
+ ]
+}

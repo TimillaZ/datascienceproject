@@ -1,0 +1,13 @@
+setup 2.5s; candidates: valid=263,865, test=484,134
+figure: C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\examples_ranking_u374.png
+user 374 model1 (alpha=0.00): [4652, 14908, 65105]; [4652, 59936, 32086]; [4652, 29534, 54101]
+user 374 model2 (alpha=0.45): [4652, 14908, 65105]; [4652, 5748, 36198]; [4652, 54819, 47893]
+figure: C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\recommend_u374_o0_top.png
+figure: C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\examples_ranking_u456.png
+user 456 model1 (alpha=0.00): [53348, 14908, 65022]; [53348, 55919, 65105]; [53348, 23652, 61381]
+user 456 model2 (alpha=0.45): [53348, 14908, 65022]; [53348, 23652, 61381]; [53348, 29534, 20273]
+figure: C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\recommend_u456_o0_top.png
+figure: C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\examples_ranking_u218.png
+user 218 model1 (alpha=0.00): [72294, 14908, 42244]; [72294, 57606, 23835]; [72294, 50125, 46767]
+user 218 model2 (alpha=0.45): [72294, 57598, 23835]; [72294, 57142, 31604]; [72294, 18475, 32879]
+figure: C:\Users\Timi\Desktop\Data Science Lab\datascienceproject\results\figures\recommend_u218_o0_top.png

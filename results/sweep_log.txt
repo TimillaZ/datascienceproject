@@ -1,0 +1,245 @@
+[mlp_h256_do0_wd0_s0] cached: valid loss 0.2737, auc 0.7625
+[mlp_h256_do0.2_wd0_s0] cached: valid loss 0.2697, auc 0.7613
+[mlp_h256_do0.5_wd0_s0] cached: valid loss 0.2710, auc 0.7471
+[mlp_h512-256_do0_wd0_s0] cached: valid loss 0.2714, auc 0.7692
+[mlp_h512-256_do0.2_wd0_s0] cached: valid loss 0.2692, auc 0.7706
+[mlp_h512-256_do0.5_wd0_s0] cached: valid loss 0.2642, auc 0.7700
+[mlp_h1024-512_do0_wd0_s0] cached: valid loss 0.2692, auc 0.7695
+[mlp_h1024-512_do0.2_wd0_s0] cached: valid loss 0.2691, auc 0.7631
+[mlp_h1024-512_do0.5_wd0_s0] cached: valid loss 0.2677, auc 0.7659
+[mlp_h256_do0_wd0_rs_s0] 393,729 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2491 (auc 0.8054)  valid 0.2789 (auc 0.7307)  2.7s
+  epoch  2  train 0.2375 (auc 0.8304)  valid 0.2767 (auc 0.7472)  2.3s
+  epoch  3  train 0.2314 (auc 0.8429)  valid 0.2731 (auc 0.7553)  2.3s
+  epoch  4  train 0.2251 (auc 0.8551)  valid 0.2784 (auc 0.7556)  2.3s
+  epoch  5  train 0.2193 (auc 0.8649)  valid 0.2707 (auc 0.7654)  2.4s
+  epoch  6  train 0.2199 (auc 0.8745)  valid 0.2850 (auc 0.7612)  2.3s
+  epoch  7  train 0.2083 (auc 0.8826)  valid 0.2794 (auc 0.7575)  2.6s
+  epoch  8  train 0.2061 (auc 0.8871)  valid 0.2773 (auc 0.7620)  2.4s
+  epoch  9  train 0.2000 (auc 0.8954)  valid 0.2807 (auc 0.7590)  2.3s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 5: valid loss 0.2707, auc 0.7654
+[mlp_h256_do0.2_wd0_rs_s0] 393,729 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2533 (auc 0.7966)  valid 0.2797 (auc 0.7214)  2.6s
+  epoch  2  train 0.2451 (auc 0.8176)  valid 0.2795 (auc 0.7362)  2.4s
+  epoch  3  train 0.2385 (auc 0.8296)  valid 0.2738 (auc 0.7457)  2.4s
+  epoch  4  train 0.2339 (auc 0.8385)  valid 0.2705 (auc 0.7538)  2.4s
+  epoch  5  train 0.2291 (auc 0.8474)  valid 0.2711 (auc 0.7549)  2.4s
+  epoch  6  train 0.2250 (auc 0.8545)  valid 0.2724 (auc 0.7547)  2.4s
+  epoch  7  train 0.2217 (auc 0.8618)  valid 0.2705 (auc 0.7564)  2.6s
+  epoch  8  train 0.2190 (auc 0.8653)  valid 0.2721 (auc 0.7562)  2.5s
+  epoch  9  train 0.2158 (auc 0.8718)  valid 0.2721 (auc 0.7598)  2.4s
+  epoch 10  train 0.2124 (auc 0.8773)  valid 0.2713 (auc 0.7593)  2.4s
+  epoch 11  train 0.2091 (auc 0.8843)  valid 0.2699 (auc 0.7607)  2.4s
+  epoch 12  train 0.2074 (auc 0.8869)  valid 0.2748 (auc 0.7569)  2.4s
+  epoch 13  train 0.2044 (auc 0.8895)  valid 0.2748 (auc 0.7573)  2.4s
+  epoch 14  train 0.2040 (auc 0.8945)  valid 0.2744 (auc 0.7577)  2.4s
+  epoch 15  train 0.1991 (auc 0.8982)  valid 0.2730 (auc 0.7612)  2.5s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 11: valid loss 0.2699, auc 0.7607
+[mlp_h256_do0.5_wd0_rs_s0] 393,729 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2600 (auc 0.7829)  valid 0.2831 (auc 0.7028)  2.8s
+  epoch  2  train 0.2535 (auc 0.7973)  valid 0.2811 (auc 0.7162)  2.4s
+  epoch  3  train 0.2485 (auc 0.8096)  valid 0.2758 (auc 0.7309)  2.4s
+  epoch  4  train 0.2466 (auc 0.8158)  valid 0.2735 (auc 0.7370)  2.4s
+  epoch  5  train 0.2424 (auc 0.8239)  valid 0.2730 (auc 0.7401)  2.5s
+  epoch  6  train 0.2400 (auc 0.8270)  valid 0.2744 (auc 0.7414)  2.4s
+  epoch  7  train 0.2393 (auc 0.8338)  valid 0.2721 (auc 0.7434)  2.4s
+  epoch  8  train 0.2357 (auc 0.8367)  valid 0.2714 (auc 0.7479)  2.4s
+  epoch  9  train 0.2334 (auc 0.8424)  valid 0.2708 (auc 0.7499)  2.4s
+  epoch 10  train 0.2333 (auc 0.8445)  valid 0.2705 (auc 0.7484)  2.4s
+  epoch 11  train 0.2310 (auc 0.8497)  valid 0.2695 (auc 0.7508)  2.4s
+  epoch 12  train 0.2288 (auc 0.8516)  valid 0.2706 (auc 0.7496)  2.6s
+  epoch 13  train 0.2272 (auc 0.8541)  valid 0.2705 (auc 0.7502)  2.5s
+  epoch 14  train 0.2262 (auc 0.8602)  valid 0.2701 (auc 0.7530)  2.4s
+  epoch 15  train 0.2239 (auc 0.8633)  valid 0.2676 (auc 0.7600)  2.4s
+  epoch 16  train 0.2237 (auc 0.8657)  valid 0.2696 (auc 0.7543)  2.4s
+  epoch 17  train 0.2205 (auc 0.8675)  valid 0.2691 (auc 0.7550)  2.4s
+  epoch 18  train 0.2193 (auc 0.8727)  valid 0.2678 (auc 0.7570)  2.5s
+  epoch 19  train 0.2171 (auc 0.8751)  valid 0.2689 (auc 0.7564)  2.4s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 15: valid loss 0.2676, auc 0.7600
+[mlp_h512-256_do0_wd0_rs_s0] 918,529 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2450 (auc 0.8162)  valid 0.2722 (auc 0.7468)  3.1s
+  epoch  2  train 0.2291 (auc 0.8470)  valid 0.2714 (auc 0.7647)  3.0s
+  epoch  3  train 0.2192 (auc 0.8660)  valid 0.2683 (auc 0.7698)  3.1s
+  epoch  4  train 0.2087 (auc 0.8833)  valid 0.2741 (auc 0.7726)  3.5s
+  epoch  5  train 0.1984 (auc 0.8971)  valid 0.2732 (auc 0.7735)  3.2s
+  epoch  6  train 0.1896 (auc 0.9158)  valid 0.2815 (auc 0.7697)  3.0s
+  epoch  7  train 0.1737 (auc 0.9293)  valid 0.2825 (auc 0.7719)  3.0s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 3: valid loss 0.2683, auc 0.7698
+[mlp_h512-256_do0.2_wd0_rs_s0] 918,529 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2498 (auc 0.8060)  valid 0.2755 (auc 0.7362)  3.2s
+  epoch  2  train 0.2381 (auc 0.8327)  valid 0.2720 (auc 0.7533)  3.4s
+  epoch  3  train 0.2319 (auc 0.8443)  valid 0.2704 (auc 0.7598)  3.5s
+  epoch  4  train 0.2231 (auc 0.8600)  valid 0.2686 (auc 0.7659)  3.3s
+  epoch  5  train 0.2156 (auc 0.8725)  valid 0.2670 (auc 0.7704)  3.0s
+  epoch  6  train 0.2095 (auc 0.8823)  valid 0.2676 (auc 0.7729)  3.1s
+  epoch  7  train 0.2033 (auc 0.8931)  valid 0.2673 (auc 0.7770)  3.1s
+  epoch  8  train 0.1992 (auc 0.9011)  valid 0.2666 (auc 0.7753)  3.1s
+  epoch  9  train 0.1941 (auc 0.9073)  valid 0.2698 (auc 0.7747)  3.1s
+  epoch 10  train 0.1917 (auc 0.9152)  valid 0.2684 (auc 0.7769)  3.1s
+  epoch 11  train 0.1845 (auc 0.9208)  valid 0.2718 (auc 0.7741)  3.1s
+  epoch 12  train 0.1814 (auc 0.9261)  valid 0.2707 (auc 0.7741)  3.2s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 8: valid loss 0.2666, auc 0.7753
+[mlp_h512-256_do0.5_wd0_rs_s0] 918,529 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2593 (auc 0.7841)  valid 0.2824 (auc 0.7077)  3.2s
+  epoch  2  train 0.2522 (auc 0.8069)  valid 0.2770 (auc 0.7286)  3.2s
+  epoch  3  train 0.2480 (auc 0.8143)  valid 0.2741 (auc 0.7390)  3.3s
+  epoch  4  train 0.2429 (auc 0.8251)  valid 0.2712 (auc 0.7481)  3.1s
+  epoch  5  train 0.2414 (auc 0.8319)  valid 0.2694 (auc 0.7550)  3.2s
+  epoch  6  train 0.2388 (auc 0.8368)  valid 0.2685 (auc 0.7555)  3.1s
+  epoch  7  train 0.2365 (auc 0.8454)  valid 0.2665 (auc 0.7634)  3.1s
+  epoch  8  train 0.2369 (auc 0.8482)  valid 0.2667 (auc 0.7629)  3.1s
+  epoch  9  train 0.2333 (auc 0.8523)  valid 0.2657 (auc 0.7657)  3.1s
+  epoch 10  train 0.2347 (auc 0.8560)  valid 0.2678 (auc 0.7680)  3.1s
+  epoch 11  train 0.2319 (auc 0.8608)  valid 0.2650 (auc 0.7686)  3.1s
+  epoch 12  train 0.2325 (auc 0.8593)  valid 0.2659 (auc 0.7660)  3.2s
+  epoch 13  train 0.2303 (auc 0.8658)  valid 0.2645 (auc 0.7692)  3.2s
+  epoch 14  train 0.2285 (auc 0.8706)  valid 0.2641 (auc 0.7714)  3.1s
+  epoch 15  train 0.2256 (auc 0.8738)  valid 0.2646 (auc 0.7706)  3.4s
+  epoch 16  train 0.2288 (auc 0.8741)  valid 0.2651 (auc 0.7691)  3.3s
+  epoch 17  train 0.2201 (auc 0.8778)  valid 0.2639 (auc 0.7704)  3.8s
+  epoch 18  train 0.2236 (auc 0.8840)  valid 0.2648 (auc 0.7743)  6.4s
+  epoch 19  train 0.2207 (auc 0.8855)  valid 0.2634 (auc 0.7726)  6.3s
+  epoch 20  train 0.2214 (auc 0.8883)  valid 0.2637 (auc 0.7728)  6.3s
+  epoch 21  train 0.2146 (auc 0.8900)  valid 0.2643 (auc 0.7732)  6.5s
+  epoch 22  train 0.2151 (auc 0.8942)  valid 0.2632 (auc 0.7746)  6.4s
+  epoch 23  train 0.2173 (auc 0.8951)  valid 0.2639 (auc 0.7753)  6.4s
+  epoch 24  train 0.2148 (auc 0.8969)  valid 0.2629 (auc 0.7749)  6.5s
+  epoch 25  train 0.2118 (auc 0.8986)  valid 0.2634 (auc 0.7739)  5.3s
+  epoch 26  train 0.2155 (auc 0.9021)  valid 0.2635 (auc 0.7767)  3.2s
+  epoch 27  train 0.2083 (auc 0.9049)  valid 0.2636 (auc 0.7738)  3.0s
+  epoch 28  train 0.2113 (auc 0.9058)  valid 0.2639 (auc 0.7736)  3.1s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 24: valid loss 0.2629, auc 0.7749
+[mlp_h1024-512_do0_wd0_rs_s0] 2,099,201 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2453 (auc 0.8146)  valid 0.2732 (auc 0.7450)  4.0s
+  epoch  2  train 0.2290 (auc 0.8470)  valid 0.2706 (auc 0.7635)  3.8s
+  epoch  3  train 0.2193 (auc 0.8669)  valid 0.2685 (auc 0.7685)  4.0s
+  epoch  4  train 0.2081 (auc 0.8866)  valid 0.2747 (auc 0.7719)  3.9s
+  epoch  5  train 0.1919 (auc 0.9077)  valid 0.2710 (auc 0.7768)  3.8s
+  epoch  6  train 0.1828 (auc 0.9264)  valid 0.2811 (auc 0.7708)  3.9s
+  epoch  7  train 0.1630 (auc 0.9401)  valid 0.2953 (auc 0.7681)  3.8s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 3: valid loss 0.2685, auc 0.7685
+[mlp_h1024-512_do0.2_wd0_rs_s0] 2,099,201 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2486 (auc 0.8077)  valid 0.2745 (auc 0.7386)  3.9s
+  epoch  2  train 0.2400 (auc 0.8272)  valid 0.2789 (auc 0.7439)  3.7s
+  epoch  3  train 0.2320 (auc 0.8530)  valid 0.2671 (auc 0.7686)  3.8s
+  epoch  4  train 0.2205 (auc 0.8682)  valid 0.2674 (auc 0.7689)  3.6s
+  epoch  5  train 0.2111 (auc 0.8819)  valid 0.2680 (auc 0.7723)  3.7s
+  epoch  6  train 0.2046 (auc 0.8940)  valid 0.2651 (auc 0.7780)  3.6s
+  epoch  7  train 0.1968 (auc 0.9038)  valid 0.2758 (auc 0.7699)  3.7s
+  epoch  8  train 0.1881 (auc 0.9181)  valid 0.2703 (auc 0.7772)  3.8s
+  epoch  9  train 0.1812 (auc 0.9259)  valid 0.2732 (auc 0.7771)  3.9s
+  epoch 10  train 0.1774 (auc 0.9334)  valid 0.2760 (auc 0.7757)  4.7s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 6: valid loss 0.2651, auc 0.7780
+[mlp_h1024-512_do0.5_wd0_rs_s0] 2,099,201 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2556 (auc 0.7941)  valid 0.2783 (auc 0.7224)  4.0s
+  epoch  2  train 0.2478 (auc 0.8119)  valid 0.2757 (auc 0.7374)  3.8s
+  epoch  3  train 0.2480 (auc 0.8275)  valid 0.2745 (auc 0.7521)  3.8s
+  epoch  4  train 0.2396 (auc 0.8369)  valid 0.2693 (auc 0.7564)  5.2s
+  epoch  5  train 0.2356 (auc 0.8439)  valid 0.2672 (auc 0.7616)  3.8s
+  epoch  6  train 0.2354 (auc 0.8499)  valid 0.2677 (auc 0.7646)  3.8s
+  epoch  7  train 0.2314 (auc 0.8517)  valid 0.2707 (auc 0.7571)  8.6s
+  epoch  8  train 0.2319 (auc 0.8612)  valid 0.2690 (auc 0.7649)  8.6s
+  epoch  9  train 0.2312 (auc 0.8650)  valid 0.2682 (auc 0.7668)  3.8s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 5: valid loss 0.2672, auc 0.7616
+best config: hidden=[512, 256] dropout=0.5 resample=True (valid loss 0.2629, auc 0.7749)
+[mlp_h512-256_do0.5_wd0_rs_s1] 918,529 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2573 (auc 0.7851)  valid 0.2801 (auc 0.7156)  3.4s
+  epoch  2  train 0.2506 (auc 0.8020)  valid 0.2767 (auc 0.7307)  3.3s
+  epoch  3  train 0.2493 (auc 0.8163)  valid 0.2742 (auc 0.7478)  3.3s
+  epoch  4  train 0.2436 (auc 0.8252)  valid 0.2693 (auc 0.7536)  3.5s
+  epoch  5  train 0.2398 (auc 0.8326)  valid 0.2688 (auc 0.7596)  3.6s
+  epoch  6  train 0.2412 (auc 0.8370)  valid 0.2692 (auc 0.7608)  3.2s
+  epoch  7  train 0.2361 (auc 0.8447)  valid 0.2675 (auc 0.7636)  5.6s
+  epoch  8  train 0.2358 (auc 0.8479)  valid 0.2664 (auc 0.7657)  5.8s
+  epoch  9  train 0.2383 (auc 0.8528)  valid 0.2675 (auc 0.7670)  3.3s
+  epoch 10  train 0.2317 (auc 0.8574)  valid 0.2658 (auc 0.7675)  3.3s
+  epoch 11  train 0.2316 (auc 0.8605)  valid 0.2662 (auc 0.7697)  3.3s
+  epoch 12  train 0.2295 (auc 0.8645)  valid 0.2653 (auc 0.7693)  3.4s
+  epoch 13  train 0.2321 (auc 0.8682)  valid 0.2671 (auc 0.7724)  3.3s
+  epoch 14  train 0.2283 (auc 0.8717)  valid 0.2667 (auc 0.7728)  3.3s
+  epoch 15  train 0.2286 (auc 0.8732)  valid 0.2675 (auc 0.7705)  3.4s
+  epoch 16  train 0.2226 (auc 0.8786)  valid 0.2653 (auc 0.7705)  3.6s
+  epoch 17  train 0.2223 (auc 0.8797)  valid 0.2645 (auc 0.7726)  3.3s
+  epoch 18  train 0.2182 (auc 0.8839)  valid 0.2638 (auc 0.7731)  3.3s
+  epoch 19  train 0.2229 (auc 0.8854)  valid 0.2647 (auc 0.7723)  3.2s
+  epoch 20  train 0.2183 (auc 0.8891)  valid 0.2641 (auc 0.7734)  3.3s
+  epoch 21  train 0.2138 (auc 0.8915)  valid 0.2649 (auc 0.7732)  3.3s
+  epoch 22  train 0.2172 (auc 0.8939)  valid 0.2647 (auc 0.7712)  3.3s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 18: valid loss 0.2638, auc 0.7731
+[mlp_h512-256_do0.5_wd0_rs_s2] 918,529 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2602 (auc 0.7862)  valid 0.2805 (auc 0.7168)  3.3s
+  epoch  2  train 0.2538 (auc 0.8023)  valid 0.2784 (auc 0.7250)  3.3s
+  epoch  3  train 0.2459 (auc 0.8154)  valid 0.2724 (auc 0.7427)  3.3s
+  epoch  4  train 0.2466 (auc 0.8254)  valid 0.2709 (auc 0.7539)  3.3s
+  epoch  5  train 0.2445 (auc 0.8297)  valid 0.2709 (auc 0.7522)  3.2s
+  epoch  6  train 0.2399 (auc 0.8380)  valid 0.2684 (auc 0.7576)  3.2s
+  epoch  7  train 0.2402 (auc 0.8438)  valid 0.2682 (auc 0.7637)  3.3s
+  epoch  8  train 0.2341 (auc 0.8480)  valid 0.2658 (auc 0.7636)  3.3s
+  epoch  9  train 0.2325 (auc 0.8520)  valid 0.2663 (auc 0.7624)  8.1s
+  epoch 10  train 0.2320 (auc 0.8569)  valid 0.2650 (auc 0.7680)  5.7s
+  epoch 11  train 0.2315 (auc 0.8588)  valid 0.2644 (auc 0.7689)  3.3s
+  epoch 12  train 0.2295 (auc 0.8641)  valid 0.2646 (auc 0.7708)  3.3s
+  epoch 13  train 0.2276 (auc 0.8669)  valid 0.2639 (auc 0.7718)  3.2s
+  epoch 14  train 0.2255 (auc 0.8720)  valid 0.2641 (auc 0.7717)  3.3s
+  epoch 15  train 0.2251 (auc 0.8736)  valid 0.2635 (auc 0.7727)  3.3s
+  epoch 16  train 0.2263 (auc 0.8766)  valid 0.2656 (auc 0.7701)  3.3s
+  epoch 17  train 0.2220 (auc 0.8789)  valid 0.2642 (auc 0.7722)  3.4s
+  epoch 18  train 0.2256 (auc 0.8830)  valid 0.2647 (auc 0.7735)  3.3s
+  epoch 19  train 0.2242 (auc 0.8862)  valid 0.2634 (auc 0.7768)  3.3s
+  epoch 20  train 0.2211 (auc 0.8862)  valid 0.2638 (auc 0.7747)  3.3s
+  epoch 21  train 0.2208 (auc 0.8891)  valid 0.2633 (auc 0.7746)  3.3s
+  epoch 22  train 0.2131 (auc 0.8940)  valid 0.2626 (auc 0.7764)  3.3s
+  epoch 23  train 0.2186 (auc 0.8956)  valid 0.2639 (auc 0.7754)  3.3s
+  epoch 24  train 0.2140 (auc 0.8972)  valid 0.2634 (auc 0.7750)  3.3s
+  epoch 25  train 0.2139 (auc 0.9001)  valid 0.2635 (auc 0.7749)  7.9s
+  epoch 26  train 0.2134 (auc 0.9007)  valid 0.2640 (auc 0.7751)  10.1s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 22: valid loss 0.2626, auc 0.7764
+[mlp_h512-256_do0.5_wd0_rs_s3] 918,529 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2610 (auc 0.7861)  valid 0.2784 (auc 0.7183)  10.1s
+  epoch  2  train 0.2558 (auc 0.8044)  valid 0.2781 (auc 0.7327)  10.1s
+  epoch  3  train 0.2490 (auc 0.8155)  valid 0.2724 (auc 0.7415)  10.4s
+  epoch  4  train 0.2467 (auc 0.8258)  valid 0.2693 (auc 0.7555)  10.1s
+  epoch  5  train 0.2437 (auc 0.8305)  valid 0.2707 (auc 0.7520)  10.0s
+  epoch  6  train 0.2455 (auc 0.8361)  valid 0.2702 (auc 0.7601)  5.7s
+  epoch  7  train 0.2415 (auc 0.8447)  valid 0.2685 (auc 0.7628)  3.3s
+  epoch  8  train 0.2381 (auc 0.8477)  valid 0.2679 (auc 0.7633)  3.3s
+  epoch  9  train 0.2344 (auc 0.8523)  valid 0.2659 (auc 0.7640)  5.8s
+  epoch 10  train 0.2343 (auc 0.8571)  valid 0.2674 (auc 0.7655)  3.5s
+  epoch 11  train 0.2327 (auc 0.8616)  valid 0.2643 (auc 0.7711)  3.3s
+  epoch 12  train 0.2289 (auc 0.8628)  valid 0.2651 (auc 0.7683)  3.3s
+  epoch 13  train 0.2302 (auc 0.8683)  valid 0.2637 (auc 0.7717)  3.3s
+  epoch 14  train 0.2271 (auc 0.8713)  valid 0.2639 (auc 0.7741)  5.8s
+  epoch 15  train 0.2272 (auc 0.8746)  valid 0.2647 (auc 0.7706)  3.3s
+  epoch 16  train 0.2278 (auc 0.8762)  valid 0.2651 (auc 0.7690)  3.3s
+  epoch 17  train 0.2256 (auc 0.8807)  valid 0.2639 (auc 0.7738)  3.4s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 13: valid loss 0.2637, auc 0.7717
+[mlp_h512-256_do0.5_wd0_rs_s4] 918,529 params, 1,400,586 train / 138,215 valid outfits on cuda
+  epoch  1  train 0.2569 (auc 0.7822)  valid 0.2809 (auc 0.7125)  3.4s
+  epoch  2  train 0.2543 (auc 0.8021)  valid 0.2785 (auc 0.7348)  3.5s
+  epoch  3  train 0.2468 (auc 0.8154)  valid 0.2710 (auc 0.7485)  3.5s
+  epoch  4  train 0.2437 (auc 0.8216)  valid 0.2717 (auc 0.7467)  3.3s
+  epoch  5  train 0.2422 (auc 0.8309)  valid 0.2701 (auc 0.7549)  5.7s
+  epoch  6  train 0.2420 (auc 0.8371)  valid 0.2700 (auc 0.7590)  3.3s
+  epoch  7  train 0.2372 (auc 0.8425)  valid 0.2671 (auc 0.7642)  3.3s
+  epoch  8  train 0.2381 (auc 0.8468)  valid 0.2676 (auc 0.7668)  3.3s
+  epoch  9  train 0.2340 (auc 0.8519)  valid 0.2675 (auc 0.7667)  7.9s
+  epoch 10  train 0.2356 (auc 0.8568)  valid 0.2667 (auc 0.7699)  7.9s
+  epoch 11  train 0.2295 (auc 0.8605)  valid 0.2643 (auc 0.7714)  3.3s
+  epoch 12  train 0.2325 (auc 0.8628)  valid 0.2662 (auc 0.7713)  3.2s
+  epoch 13  train 0.2273 (auc 0.8654)  valid 0.2657 (auc 0.7686)  3.3s
+  epoch 14  train 0.2238 (auc 0.8705)  valid 0.2653 (auc 0.7706)  10.1s
+  epoch 15  train 0.2245 (auc 0.8727)  valid 0.2643 (auc 0.7716)  5.6s
+  early stop: no valid-loss improvement for 4 epochs
+  best epoch 11: valid loss 0.2643, auc 0.7714
