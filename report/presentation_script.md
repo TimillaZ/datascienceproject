@@ -10,26 +10,28 @@ ECE 460J Final Project · video presentation · Avery Neale, Illango Zaruba, Siv
 | # | Time | Speaker | On screen |
 |---|---|---|---|
 | 1 | 0:00–0:55 | Avery | Slide 1: title |
-| 2 | 0:55–2:00 | Avery | Slide 2: two questions + system diagram |
-| 3 | 2:00–3:15 | Avery | Slide 3: dataset |
-| 4 | 3:15–4:25 | Illango | Slide 4: baseline + Model 1 diagram |
-| 5 | 4:25–5:35 | Illango | **Figure 1**: training curves |
-| 6 | 5:35–6:50 | Illango | Slide 6: style vector + formula |
+| 2 | 0:55–2:00 | Avery | Slide 2: two questions |
+| 3 | 2:00–3:15 | Avery | Slide 3: data |
+| 4 | 3:15–4:25 | Illango | Slide 4: baseline + Model 1 |
+| 5 | 4:25–5:35 | Illango | Slide 5: **Figure 1**, training curves |
+| 6 | 5:35–6:50 | Illango | Slide 6: Model 2 style vector |
 | 7 | 6:50–8:10 | Sivan | Slide 7: the three test protocols |
-| 8 | 8:10–9:40 | Sivan | **Figure 2**: main results |
+| 8 | 8:10–9:40 | Sivan | Slide 8: **Figure 2**, main results |
 | 9* | 9:40–10:45 | Sivan | Slide 9: three sources of randomness |
-| 10 | 10:45–12:10 | Sivan | **Figure 3**: alpha curves, then **Figure 4**: k sweep |
-| 11* | 12:10–13:25 | Avery | **Figure 5**: completion |
-| 12 | 13:25–14:20 | Avery | **Figure 6**: per-user analysis |
-| 13 | 14:20–16:20 | Illango | **Figure 7**: user 374, then **Figure 8**: user 218 |
-| 14* | 16:20–17:20 | Illango | Slide 14: course concepts |
-| 15 | 17:20–18:20 | Sivan | Slide 15: limitations + future work |
-| 16 | 18:20–18:45 | Avery | Slide 16: answer + credits |
+| 10 | 10:45–12:10 | Sivan | Slides 10–11: **Figures 3–4**, alpha and history |
+| 11* | 12:10–13:25 | Avery | Slide 12: **Figure 5**, completion |
+| 12 | 13:25–14:20 | Avery | Slide 13: **Figure 6**, per-user analysis |
+| 13 | 14:20–16:20 | Illango | Slides 14–15: **Figures 7–8**, two users |
+| 14* | 16:20–17:20 | Illango | Slide 16: course concepts |
+| 15 | 17:20–18:20 | Sivan | Slide 17: limitations + next steps |
+| 16 | 18:20–18:45 | Avery | Slide 18: answer + credits |
 
 **Estimated length: about 18:45** (2,258 spoken words at 140 words per minute, plus a few seconds per slide change and pointing cue). Speaking time: Avery ≈ 5:55 · Illango ≈ 6:35 · Sivan ≈ 6:15. Sections marked * are optional; dropping all of them saves about 3:25.
 
-*[Lines in brackets are stage directions, not spoken.]* Figures are in `results/figures/`.
-Put **one figure per slide, full width**.
+**Slides:** https://claude.ai/artifact/2QXfX4aEU4PZDS7ggHdk2D (18 slides; each slide’s speaker notes
+hold its lines from this script). The slide numbers below match that deck.
+
+*[Lines in brackets are stage directions, not spoken.]*
 
 ---
 
@@ -70,8 +72,7 @@ knows compatibility, and that same network plus a personal style vector.
 
 > **SHOW** Slide 3: "Polyvore-U, 630 users". Table: about 201 / 20 / 36 outfits per user
 > (train / validation / test); 10 random-mix negatives per real outfit; 212k items with
-> ResNet-34 features. Add one example outfit (top, bottom, shoes). You can crop a column
-> from `examples_ranking_u374.png`.
+> ResNet-34 features. One example outfit (top, bottom, shoes) on the right.
 
 **AVERY:** Our data is Polyvore-U, from Lu and colleagues at CVPR 2019. Polyvore was a
 fashion website where people built and shared outfits, and we used the version with 630
@@ -105,7 +106,7 @@ examples: every real training outfit plus its ten random negatives.
 
 ### 5. Overfitting and how we fixed it (4:25–5:35, Illango)
 
-> **SHOW** Figure 1: `training_curves.png`
+> **SHOW** Slide 5 · Figure 1: `training_curves.png`
 >
 > ![thumb](../results/figures/training_curves.png)
 
@@ -159,7 +160,7 @@ control, we rerun Model 2 with each user's profile swapped for a random other us
 
 ### 8. Main result (8:10–9:40, Sivan)
 
-> **SHOW** Figure 2: `main_results.png`. Zoom in on the left (AUC) panel if you can.
+> **SHOW** Slide 8 · Figure 2: `main_results.png`. Zoom in on the left (AUC) panel if you can.
 >
 > ![thumb](../results/figures/main_results.png)
 
@@ -196,7 +197,7 @@ differences, and the p-value is far below 0.001.
 
 ### 10. How much style, and how much history (10:45–12:10, Sivan)
 
-> **SHOW** Figure 3: `alpha_curves.png`
+> **SHOW** Slide 10 · Figure 3: `alpha_curves.png`
 >
 > ![thumb](../results/figures/alpha_curves.png)
 
@@ -209,7 +210,7 @@ style vector from Model 1's hidden layer instead of the raw image features, it b
 That layer was trained to tell real outfits from random ones, and it seems to throw away
 what makes one person's taste different from another's.
 
-> **SHOW** Figure 4: `k_sweep.png`
+> **SHOW** Slide 11 · Figure 4: `k_sweep.png`
 >
 > ![thumb](../results/figures/k_sweep.png)
 
@@ -220,7 +221,7 @@ about 0.10. After that the returns flatten out; with all 200 training outfits th
 
 ### 11. Item-level tasks (12:10–13:25, Avery, optional)
 
-> **SHOW** Figure 5: `completion.png`
+> **SHOW** Slide 12 · Figure 5: `completion.png`
 >
 > ![thumb](../results/figures/completion.png)
 
@@ -238,7 +239,7 @@ difference, again because the wrong answers are random items.
 
 ### 12. Who benefits (13:25–14:20, Avery)
 
-> **SHOW** Figure 6: `user_analysis.png`
+> **SHOW** Slide 13 · Figure 6: `user_analysis.png`
 >
 > ![thumb](../results/figures/user_analysis.png)
 
@@ -253,7 +254,7 @@ lands somewhere in between and matches none of them well.
 
 ### 13. Two users up close (14:20–16:20, Illango)
 
-> **SHOW** Figure 7: `examples_ranking_u374.png`
+> **SHOW** Slide 14 · Figure 7: `examples_ranking_u374.png`
 >
 > ![thumb](../results/figures/examples_ranking_u374.png)
 
@@ -266,7 +267,7 @@ ranking for. With Model 2 it moves up to 88. *[point to "Model 2: top 3"]* The t
 still aren't theirs, but they're other people's outfits in a similar casual style. So five
 outfits move you up a lot, but rarely all the way to the top.
 
-> **SHOW** Figure 8: `recommend_u218_o0_top.png`
+> **SHOW** Slide 15 · Figure 8: `recommend_u218_o0_top.png`
 >
 > ![thumb](../results/figures/recommend_u218_o0_top.png)
 
@@ -275,7 +276,7 @@ possible bottom-and-shoe combination in the test catalogue, about 180 million ou
 takes around 20 seconds, because the network's first layer splits into a separate part for
 each item, so each item's part is computed only once. This is user 218, the user
 personalization hurt most. *[point to the five liked outfits]* Every liked outfit is a dark
-top with slim black jeans. *[point to the floral top]* Given this green floral top, Model 1
+top with slim black jeans. *[point to the palm-print top]* Given this green palm-print top, Model 1
 suggests summery options. *[point to "Model 2: top 3"]* Model 2 does exactly what the
 profile says: three pairs of jeans. But what the user actually wore *[point to "their real
 outfit"]* was yellow print shorts and nude heels, nothing like their history. A single
@@ -283,7 +284,7 @@ style vector can't predict someone stepping outside their usual look.
 
 ### 14. Connection to the course (16:20–17:20, Illango, optional)
 
-> **SHOW** Slide 14: "What we used from ECE 460J": transfer learning · logistic / BCE loss ·
+> **SHOW** Slide 18: "What we used from ECE 460J": transfer learning · logistic / BCE loss ·
 > train vs. validation curves, early stopping, dropout, augmentation · validation-set tuning ·
 > cosine similarity / nearest neighbours · ROC-AUC, NDCG, bootstrap · recommender cold start.
 
@@ -300,7 +301,7 @@ content-based profile instead of collaborative filtering.
 
 ### 15. Limitations and future work (17:20–18:20, Sivan)
 
-> **SHOW** Slide 15: two columns. **Limitations**: frozen ImageNet features · no gain on
+> **SHOW** Slide 17: two columns. **Limitations**: frozen ImageNet features · no gain on
 > fill-in-the-blank · one average can't capture several styles · "liked" = created ·
 > one dataset. **Next**: learn the style space · mixture of styles · CLIP features ·
 > second dataset · small app.
@@ -317,7 +318,7 @@ and a second dataset.
 
 ### 16. Answer and credits (18:20–18:45, Avery)
 
-> **SHOW** Slide 16: "Yes, for the part compatibility can't solve: choosing among outfits
+> **SHOW** Slide 18: "Yes, for the part compatibility can't solve: choosing among outfits
 > that all work." Credits: Polyvore-U (Lu et al., CVPR 2019) · features and processed data:
 > lzcn/outfit-datasets · per-user evaluation protocol: Lu et al. / lzcn/outfit-recommendation
 > · code: github.com/TimillaZ/datascienceproject
@@ -331,8 +332,8 @@ per-user protocol. Our code is linked on the slide. Thanks for watching!
 
 ## Recording checklist
 
-- **Slides:** 16 slides in the order above. Use the figure files in `results/figures/` at
-  full width. Make the slide fonts large, since the video may be watched small.
+- **Slides:** the 18-slide deck linked at the top, in the order above. Present it full screen,
+  and use its speaker notes as a teleprompter. It can also be downloaded as PowerPoint or PDF.
 - **Everyone must speak** (course requirement). Each person has about the same amount of
   time. Swap sections freely.
 - **Length:** the full script runs about 18:45. The course instructions say a 15-minute presentation, so if you need to come in at 15:00, drop the optional sections (9, 11 and 14, about 3:25) for roughly 15:20. Then add back whichever optional section you like best.

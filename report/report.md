@@ -434,7 +434,7 @@ a lot, but rarely all the way to the top.
 outfits) for the top of one of their real outfits.*
 
 User 218 shows how personalization fails. All five liked outfits pair a dark top with slim
-black or dark jeans. Given a green floral top, Model 1 suggests summery combinations
+black or dark jeans. Given a green palm-print top, Model 1 suggests summery combinations
 (denim, floral shorts, sandals), while Model 2 does exactly what the profile suggests:
 three pairs of jeans with sneakers or loafers. The user actually wore the top with
 yellow print shorts and nude heels, an outfit unlike anything in their profile. A static
