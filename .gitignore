@@ -18,4 +18,4 @@ Thumbs.db
 .idea/
 
 # Intermediate file from report/build_pdf.py
-report/report.html
+report/*.html

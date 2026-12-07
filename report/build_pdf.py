@@ -1,9 +1,14 @@
-"""Build report/report.pdf from report/report.md.
+"""Build PDFs from the Markdown files in report/ (default: report.md -> report.pdf).
 
 Markdown -> styled HTML (python-markdown) -> PDF (headless Chrome or Edge print).
-Re-run after editing report.md:
+Re-run after editing:
 
-    python report/build_pdf.py
+    python report/build_pdf.py                                # report.pdf
+    python report/build_pdf.py report/presentation_script.md  # presentation_script.pdf
+
+Script conventions: a paragraph starting with **NAME:** is a speaker line, a blockquote
+starting with **SHOW** is an on-screen cue, *[text in brackets]* is a stage direction,
+and an image whose alt text is "thumb" is drawn as a small thumbnail.
 """
 
 import re
@@ -15,9 +20,6 @@ from pathlib import Path
 import markdown
 
 HERE = Path(__file__).resolve().parent
-SRC = HERE / "report.md"
-HTML = HERE / "report.html"
-PDF = HERE / "report.pdf"
 
 BROWSERS = [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -69,6 +71,20 @@ figure.wide img { max-height: none; }
 figcaption { font-size: 9pt; color: #52514e; text-align: left; margin-top: 3pt; line-height: 1.35; }
 hr { border: none; border-top: 1px solid #d6d5d0; margin: 10pt 0; }
 strong { font-weight: 700; }
+/* presentation script */
+p.line { text-align: left; margin: 0 0 6pt; padding: 1pt 0 1pt 9pt; border-left: 3px solid #8a8985; }
+p.line .who { display: inline-block; min-width: 58pt; font: 600 8.5pt "Segoe UI", Arial, sans-serif;
+              letter-spacing: 0.04em; color: #0b0b0b; }
+p.who-avery { border-left-color: #2a78d6; }
+p.who-illango { border-left-color: #eb6834; }
+p.who-sivan { border-left-color: #1baf7a; }
+blockquote.cue { border-left: 3px solid #52514e; background: #f2f1ee; font-family: "Segoe UI", Arial, sans-serif;
+                 font-size: 9pt; break-inside: avoid; }
+blockquote.cue p { margin-bottom: 2pt; }
+blockquote.cue figure { margin: 4pt 0 0; text-align: left; }
+img.thumb { max-height: 1.55in !important; max-width: 60% !important; border: 1px solid #d6d5d0; }
+.cue-inline { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.5pt; color: #6b6a66; font-style: normal; }
+h3 + blockquote { break-before: avoid; }
 """
 
 
@@ -84,6 +100,13 @@ def to_html(md_text: str) -> str:
     # byline right under the title, draft notice styling
     body = re.sub(r'(</h1>\s*)<p>', r'\1<p class="byline">', body, count=1)
     body = body.replace("<blockquote>\n<p><strong>DRAFT.", '<blockquote class="draft">\n<p><strong>DRAFT.', 1)
+    # presentation-script conventions (no effect on the report)
+    body = re.sub(r"<p><strong>([A-Z][A-Z ]+):</strong>\s*",
+                  lambda m: f'<p class="line who-{m.group(1).split()[0].lower()}"><span class="who">{m.group(1)}</span>',
+                  body)
+    body = body.replace("<blockquote>\n<p><strong>SHOW", '<blockquote class="cue">\n<p><strong>SHOW')
+    body = re.sub(r"<em>\[(.*?)\]</em>", r'<span class="cue-inline">[\1]</span>', body, flags=re.S)
+    body = body.replace('alt="thumb"', 'alt="" class="thumb"')
     title = re.search(r"<h1>(.*?)</h1>", body).group(1)
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{title}</title>'
             f"<style>{CSS}</style></head><body>{body}</body></html>")
@@ -96,13 +119,18 @@ def find_browser():
     sys.exit("Chrome/Edge not found; open report/report.html in a browser and print to PDF instead.")
 
 
-def main():
-    HTML.write_text(to_html(SRC.read_text(encoding="utf-8")), encoding="utf-8")
-    browser = find_browser()
-    cmd = [browser, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--print-to-pdf-no-header",
-           "--allow-file-access-from-files", f"--print-to-pdf={PDF}", HTML.as_uri()]
+def build(src: Path):
+    html, pdf = src.with_suffix(".html"), src.with_suffix(".pdf")
+    html.write_text(to_html(src.read_text(encoding="utf-8")), encoding="utf-8")
+    cmd = [find_browser(), "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--print-to-pdf-no-header",
+           "--allow-file-access-from-files", f"--print-to-pdf={pdf}", html.as_uri()]
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
-    print(f"wrote {PDF}")
+    print(f"wrote {pdf}")
+
+
+def main():
+    for src in [Path(a).resolve() for a in sys.argv[1:]] or [HERE / "report.md"]:
+        build(src)
 
 
 if __name__ == "__main__":

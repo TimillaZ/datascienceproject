@@ -14,6 +14,7 @@ recommendations compared to clothing compatibility alone?*
 | Model 2 | Model 1 + similarity to a user style vector built from 5 of the user's *training* outfits; weight tuned on validation |
 
 Results, figures and the report draft are in [`results/`](results/) and [`report/`](report/).
+`report/report.pdf` is the report draft and `report/presentation_script.pdf` is a timed video script (about 18:45, or about 15:20 without its optional sections). Rebuild either one after editing its Markdown with `python report/build_pdf.py [file.md]`.
 
 ### Key result (test set, per-user AUC averaged over 630 users, 95% bootstrap CI)
 
